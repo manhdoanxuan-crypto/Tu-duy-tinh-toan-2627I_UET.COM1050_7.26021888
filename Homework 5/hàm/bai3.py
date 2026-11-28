@@ -1,8 +1,8 @@
 def nt(a):
     t = 0
-    if n <=1:
+    if a <=1:
         return "No"
-    if n == 2:
+    if a == 2:
         return "Yes"
     for i in range(2,int(a**0.5)+1,1):
         if a%i==0:
