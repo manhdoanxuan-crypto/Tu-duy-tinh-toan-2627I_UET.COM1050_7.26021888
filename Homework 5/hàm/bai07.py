@@ -12,6 +12,6 @@ def tinh(a: float, b: float, operat: str) -> float:
     else:
         raise ValueError("Toán tử không hợp lệ")
     return round(res, 2)
-a , b = int(input())
+a , b = float(input())
 operate = input()
 print(tinh(a,b,operate))
