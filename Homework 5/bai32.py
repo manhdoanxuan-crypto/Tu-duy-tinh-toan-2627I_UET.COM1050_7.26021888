@@ -1,4 +1,4 @@
-def tong():
+def tong(expr):
     expr = input().strip()
     return eval(expr)
 
