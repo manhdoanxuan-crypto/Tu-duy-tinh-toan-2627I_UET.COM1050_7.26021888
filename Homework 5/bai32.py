@@ -1,6 +1,5 @@
 def tong(expr):
-    expr = input().strip()
-    return eval(expr)
+    return eval(s)
 
-s = input()
+s = input().strip()
 print(tong(s))
