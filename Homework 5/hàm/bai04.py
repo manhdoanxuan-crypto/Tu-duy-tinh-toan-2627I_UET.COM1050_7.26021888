@@ -8,7 +8,7 @@ def shh(n: int) -> bool:
         if n % i == 0:
             t += i
             if i != n // i:
-                total += n // i
+                t += n // i
     return t == n
 n = int(input())
 print(shh(n))
