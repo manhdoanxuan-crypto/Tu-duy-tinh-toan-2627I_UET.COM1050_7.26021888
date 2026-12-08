@@ -1,5 +1,5 @@
 a = list(map(int,input().split()))
-d = {'positives':[],'negatives':[], 'zeros':[]}
+d = {'positives':,'negatives':, 'zeros':}
 for i in a:
     if i < 0:
         d['negatives'].append(i)
