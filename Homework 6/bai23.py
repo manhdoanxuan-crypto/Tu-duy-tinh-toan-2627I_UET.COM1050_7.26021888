@@ -3,4 +3,4 @@ x = int(input())
 for i in a:
     if i < x:
         a.remove(i)
-print(a)
+print(*a)
