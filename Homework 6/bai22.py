@@ -5,4 +5,4 @@ for i in range (len(a)):
     if a[i] > max:
         max = a[i]
         m = i
-print(m)
+print(m+1)
