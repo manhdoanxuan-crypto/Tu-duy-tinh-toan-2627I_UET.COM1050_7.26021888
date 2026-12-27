@@ -6,6 +6,6 @@ for i in s:
         if s[j].isdigit():
             t+=s[j]
         else:
-            a.appned(int(t))
+            a.append(int(t))
             t = '0'
 print(a)
