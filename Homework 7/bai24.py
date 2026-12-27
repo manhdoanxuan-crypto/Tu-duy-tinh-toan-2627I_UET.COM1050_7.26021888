@@ -1,8 +1,7 @@
-a = input()
-for i in range(len(a)-1,0,-1):
-    for j in range(i-1,0,-1):
-        if a[i] == a[j]:
-            a = a.replace(a[i], "")
-        else:
-            break
-print(a)
+s = input().strip()
+tu = s.split()
+a = []
+for w in tu:
+    if not a or w != a[-1]:
+        a.append(w)
+print(" ".join(a))
