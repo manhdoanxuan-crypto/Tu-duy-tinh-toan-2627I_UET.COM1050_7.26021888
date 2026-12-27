@@ -1,9 +1,6 @@
-s = input().strip()
-words = s.split()
-
-result = []
-for w in words:
-    if not result or w != result[-1]:
-        result.append(w)
-
-print(" ".join(result))
+s = input().split()
+a = []
+for w in s:
+    if not a or w != a[-1]:
+        a.append(w)
+print(" ".join(a))
