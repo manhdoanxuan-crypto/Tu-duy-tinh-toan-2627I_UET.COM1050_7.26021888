@@ -24,7 +24,7 @@ else:
 max = 0
 t= 0
 for i in range(len(a)):
-    if len(i) > max:
+    if len(a[i]) > max:
         t = i
-        max = len(i)
-print(a[t])
+        max = len(a[i])
+print(*a[t])
