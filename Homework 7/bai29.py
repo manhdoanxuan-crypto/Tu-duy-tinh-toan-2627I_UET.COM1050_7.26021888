@@ -8,4 +8,10 @@ for i in range(1,len(a)):
         t.append(l)
         l = [a[i]]
 t.append(l)
-print(t)
+max = 0
+vt= 0
+for i in range(len(t)):
+    if len(t[i]) > max:
+        max = len(t[i])
+        vt = i
+print(*v[t])
