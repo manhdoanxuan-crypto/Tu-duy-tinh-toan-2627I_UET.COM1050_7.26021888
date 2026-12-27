@@ -1,13 +1,5 @@
-s = input().split()
-a = []
-for i in s:
-    for r in i:
-        for j in range (len(r)):
-            t = ''
-            if s[j].isdigit():
-                t+=s[j]
-            else:
-                if t != '':
-                    a.append(int(t))
-                    t = ''
-print(a)
+import re
+s = input()
+a = [float(x) for x in re.findall(r"-?\d+(?:\.\d+)?", s)]
+print(sum(a))
+print(sum(a) / len(a))
