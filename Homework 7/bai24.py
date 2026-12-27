@@ -1,4 +1,4 @@
-s = input().split()
+s = input()
 a = []
 for w in s:
     if len(a) == 0 or w != a[-1]:
