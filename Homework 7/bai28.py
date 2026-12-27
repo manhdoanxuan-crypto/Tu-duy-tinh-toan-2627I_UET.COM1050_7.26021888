@@ -13,8 +13,8 @@ if n <= 3:
     print(0)
 else:
     a = []
+    t = []
     for i in range(2,n):
-        t = []
         if snt(i) == False:
             t.append(i)
         else:
