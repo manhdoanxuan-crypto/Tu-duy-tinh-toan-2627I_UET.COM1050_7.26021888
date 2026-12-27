@@ -18,7 +18,7 @@ else:
         if snt(i) == False:
             t.append(i)
         else:
-            a.append(t)
-            t = []
-            break
+            if len(t) > 0:
+                a.append(t)
+                t = []
 print(a)
