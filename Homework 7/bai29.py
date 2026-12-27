@@ -14,4 +14,4 @@ for i in range(len(t)):
     if len(t[i]) > max:
         max = len(t[i])
         vt = i
-print(*v[t])
+print(*t[vt])
