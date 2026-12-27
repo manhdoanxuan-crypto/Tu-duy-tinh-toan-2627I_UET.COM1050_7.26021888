@@ -1,7 +1,7 @@
-s = input()
+s = input().strip()
+tu = s.split()
 a = []
-for w in s:
-    if len(a) == 0 or w != a[-1]:
+for w in tu:
+    if not a or w != a[-1]:
         a.append(w)
-for i in a:
-    print(i,end = "")
+print(" ".join(a))
