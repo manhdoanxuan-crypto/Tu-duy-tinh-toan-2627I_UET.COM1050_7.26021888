@@ -15,12 +15,10 @@ else:
     a = []
     for i in range(2,n):
         t = []
-        for j in range(i+1,n):
-            if snt(j) == False:
-                t.append(j)
-            else:
-                a.append(t)
-                i = j
-                t = []
-                break
+        if snt(i) == False:
+            t.append(i)
+        else:
+            a.append(t)
+            t = []
+            break
 print(a)
