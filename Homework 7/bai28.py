@@ -23,8 +23,8 @@ else:
                 t = []
 max = 0
 t= 0
-for i in a:
+for i in range(len(a)):
     if len(i) > max:
         t = i
         max = len(i)
-print(a[i])
+print(a[t])
